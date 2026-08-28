@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Beyond RMSE: analysis code"
+authors:
+  - family-names: Jeon
+    given-names: ByungKi
+    affiliation: "Korea Institute of Energy Research (KIER)"
+preferred-citation:
+  type: article
+  title: "Beyond RMSE: Do the Most Accurate Building Load Forecasts Deliver the Most Operational Value?"
+  authors:
+    - family-names: Jeon
+      given-names: ByungKi
+  journal: "Energy and Buildings"
+  year: 2026
+  notes: "Under revision (ENB-D-26-05034)."

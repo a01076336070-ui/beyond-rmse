@@ -1,0 +1,10 @@
+scikit-learn>=1.9
+torch>=2.11
+scipy>=1.17
+pandas
+numpy
+joblib
+matplotlib
+seaborn
+python-docx
+pypandoc
